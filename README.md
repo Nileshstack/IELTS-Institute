@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# IELTS Institute - Home Page (React.js)
 
-## Getting Started
+A modern and responsive **Home Page** for a fictional IELTS Institute, built using **Next.js**. 
+This project is focused on **UI/UX design** and **responsive layout** rather than backend logic.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
+- **Responsive Navbar** with logo and navigation links.  
+- **Hero Section** with headline, sub-text, call-to-action button, and banner image.  
+- **Feature Cards** (Speaking Practice, Mock Tests, AI Band Score, etc.).  
+- **Student Testimonials** with short reviews.  
+- **Footer** with contact info and useful links.  
+- Clean, modern, and professional design using Tailwind CSS.  
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 📂 Tech Stack
+- **Next.js**  
+- **Vanilla CSS** (for styling and responsiveness)  
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## ⚙️ Setup Instructions
+1. **Live Website Link :** https://ielts-institute-seven.vercel.app/
+2. Clone the repository:
+   ```bash
+   git clone https://github.com/Nileshstack/IELTS-Institute.git
+   cd IELTS-Institute
+   npm install
+   npm run dev
+  Open your browser and visit:
+  http://localhost:3000
+  
+  🎨 Design Choices
 
-To learn more about Next.js, take a look at the following resources:
+Minimalist & modern look to appeal to students and professionals.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Tailwind CSS for responsive layouts and quick styling.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Consistent color palette (blue & white for trust + professionalism).
 
-## Deploy on Vercel
+Cards and testimonials to highlight institute offerings and student trust.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Clean code with reusable React components for scalability.
+    
+   
