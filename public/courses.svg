@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="256" cy="256" r="240" fill="none" stroke="#555" stroke-width="32"/>
+  <!-- Book shape -->
+  <path d="M150 160 h80 v192 h-80 a40 40 0 0 1 -40 -40 v-112 a40 40 0 0 1 40 -40z" 
+        fill="none" stroke="#555" stroke-width="32" stroke-linejoin="round"/>
+  <path d="M362 160 h-80 v192 h80 a40 40 0 0 0 40 -40 v-112 a40 40 0 0 0 -40 -40z" 
+        fill="none" stroke="#555" stroke-width="32" stroke-linejoin="round"/>
+  <!-- Book spine lines -->
+  <line x1="256" y1="160" x2="256" y2="352" stroke="#555" stroke-width="24"/>
+</svg>
